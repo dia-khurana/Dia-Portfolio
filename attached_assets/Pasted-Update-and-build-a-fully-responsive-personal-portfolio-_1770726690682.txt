@@ -1,0 +1,65 @@
+Update and build a fully responsive personal portfolio website for Dia Khurana using her LinkedIn profile (https://www.linkedin.com/in/dia-khurana/) and resume (PDF or text). The website should include the following sections and features:
+
+1. **Home / Hero Section**:
+   - Name, professional title (AI & ML Engineer), tagline.
+   - Personal profile photo and additional photos available on LinkedIn.
+   - Animated background elements with subtle AI/ML theme.
+
+2. **About Section**:
+   - Summary from LinkedIn about section.
+   - Resume highlights: career objective, key skills, location, contact info.
+   - Include LinkedIn & GitHub links.
+
+3. **Experience Section**:
+   - All positions from resume with company, title, duration, and key responsibilities.
+   - Include leadership roles: Technical Lead at GeeksforGeeks Campus Mantri Team, Hack With India, AIML Lead at GDG-On Campus.
+
+4. **Positions of Responsibility**:
+   - Leadership roles, hackathon organizing, and community contributions.
+
+5. **Education Section**:
+   - Degrees, universities, CGPA, relevant coursework.
+
+6. **Projects Section**:
+   - Include project name, description, technologies used, results, and GitHub/demo links.
+   - Examples: EduContext AI, AgriBot, TradeEase Engine, AlgoARtistry, Jambimony.
+
+7. **Skills Section**:
+   - Technical Skills: Python, R, TensorFlow, PyTorch, Keras, Scikit-Learn, NLP, LLMs, RAG, Dialogflow, Generative AI.
+   - Cloud & Tools: AWS, GCP, Docker, Git, CI/CD, Hadoop, Jupyter.
+   - Soft Skills: Leadership, Team Collaboration, Communication, Adaptability, Critical Thinking.
+
+8. **Certifications Section**:
+   - Include all certifications: Google Cloud Generative AI, GDSC, FICCI AI India Conclave Workshop, Network Bulls Industrial Visit, Google Cloud Skills Boost.
+
+9. **Achievements Section**:
+   - Hackathon wins, awards, recognitions, presentations, PR conferences.
+   - Include captions for events and achievements.
+
+10. **Gallery / Media Section (Enhanced)**:
+    - Masonry/grid layout with responsive sizing for all images.
+    - Include LinkedIn photos and additional event/general photos provided.
+    - Add hover effects: slight zoom, shadow, or overlay with photo title/event name.
+    - Clickable images opening in a lightbox/modal for full view.
+    - Captions for hackathons, conferences, presentations, and awards.
+    - Optimize images for fast loading without losing quality.
+    - Maintain modern, professional, AI/ML aesthetic.
+    - Allow easy addition of new photos later without restructuring the layout.
+
+11. **Contact Section**:
+    - Contact form (name, email, message), social media links, email.
+    - Downloadable resume button.
+
+**Design Requirements**:
+- Modern, visually appealing, mobile-friendly layout.
+- Smooth scrolling, subtle animations, dark/light mode toggle (sun/moon icon).
+- Use a Violet & Slate AI/ML-themed color palette.
+- Single Page Application (SPA) structure for seamless navigation.
+- Fully structured HTML, CSS, JS (React or Next.js optional).
+- Commented code and organized folder structure for easy updates.
+- Populate content automatically from LinkedIn and resume, with placeholders for additional photos.
+
+**Output**:
+- Fully functional, production-ready personal portfolio website for Dia Khurana.
+- Dark/light mode, interactive gallery, smooth animations, responsive design.
+- Ready to deploy on Replit.

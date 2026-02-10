@@ -1,0 +1,43 @@
+Update Dia Khurana's personal portfolio website with new content and design improvements. Key instructions:
+
+1. **Home/Hero Section**:
+   - Use my LinkedIn profile photo and any other photos I provide.
+   - Keep name, professional title, tagline; add subtle animated elements.
+
+2. **About Section**:
+   - Replace career objective with LinkedIn About summary.
+   - Highlight key resume points: skills, location, contact info, LinkedIn & GitHub links.
+
+3. **Experience & Positions of Responsibility**:
+   - Update roles, durations, and responsibilities from my resume/LinkedIn.
+   - Include leadership positions like Technical Lead roles, AIML Lead, Hackathon Organizer.
+
+4. **Education**:
+   - Degrees, universities, CGPA, and relevant coursework from resume.
+
+5. **Projects**:
+   - Include project name, description, technologies, results, GitHub/demo links.
+   - Projects: EduContext AI, AgriBot, TradeEase Engine, AlgoARtistry, Jambimony.
+
+6. **Skills & Certifications**:
+   - Update all technical, AI/ML, NLP, cloud, software, and soft skills.
+   - Certifications with name, organization, year.
+
+7. **Achievements & Gallery**:
+   - Add hackathon wins, awards, PR conferences.
+   - Include LinkedIn photos and other general photos; optimize and arrange in masonry grid.
+
+8. **Contact Section**:
+   - Update contact form, email, social links, and downloadable resume button.
+
+9. **Design Improvements**:
+   - Modern, visually appealing, mobile-friendly layout.
+   - Smooth scrolling, subtle animations, dark/light mode toggle.
+   - Keep SPA structure; maintain Framer Motion or similar animations.
+   - Commented code and clear folder structure for easy updates.
+
+10. **Assets & Placeholders**:
+    - Fetch images from LinkedIn where possible.
+    - Include placeholders for new photos or events I may add later.
+
+Output: Fully updated, responsive, AI/ML-focused portfolio website ready for deployment on Replit, with updated content, images, and smooth interactive design.

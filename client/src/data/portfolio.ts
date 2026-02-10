@@ -4,15 +4,15 @@ export const portfolioData = {
   personal: {
     name: "Dia Khurana",
     title: "AI & ML Engineer",
-    tagline: "Specializing in NLP, Generative AI, and Cloud Solutions",
+    tagline: "Innovating at the intersection of NLP, Generative AI, and Cloud Scalability",
     email: "diakhurana123@gmail.com",
     phone: "+91-9968342230",
     location: "New Delhi, India",
     profileImage: "/images/profile.png",
     resumeUrl: "/Dia_Khurana_Resume.pdf",
     social: {
-      linkedin: "https://www.linkedin.com/in/dia-khurana/", // Placeholder based on request
-      github: "https://github.com/", // Placeholder
+      linkedin: "https://www.linkedin.com/in/dia-khurana/",
+      github: "https://github.com/diakhurana",
     },
     about: "Aspiring Technical Solutions Consultant with strong foundations in conversational AI, NLP, and cloud-based ML systems. Passionate about building and deploying chatbot and virtual agent solutions, collaborating with cross-functional teams, and translating business requirements into scalable, customer-focused AI implementations. Seeking to grow with Google Cloud by enabling enterprises to solve real-world problems using conversational AI and emerging technologies.",
   },
@@ -35,7 +35,7 @@ export const portfolioData = {
       degree: "Integrated B.Tech + M.Tech in AIML",
       institution: "Amity University Haryana",
       period: "2021 - 2026",
-      details: "CGPA: 9.32. High Academic Performance reflecting strong fundamentals."
+      details: "CGPA: 9.32. High Academic Performance reflecting strong fundamentals and consistent performance."
     }
   ],
   projects: [
@@ -91,18 +91,25 @@ export const portfolioData = {
   },
   certifications: [
     { name: "Google Cloud Computing Foundations & Generative AI Certification", issuer: "GDSC" },
-    { name: "5th FICCI AI India Conclave Workshop", issuer: "FICCI" },
-    { name: "Industrial Visit Certification", issuer: "Network Bulls" },
-    { name: "Google Cloud Skills Boost in Generative AI Fundamentals", issuer: "Google Cloud" }
+    { name: "5th FICCI AI India Conclave held at New Delhi Workshop", issuer: "FICCI" },
+    { name: "Network Bulls, Industrial Visit Certification", issuer: "Network Bulls" },
+    { name: "Google Cloud Skills Boost in Generative AI Fundamentals Certificate", issuer: "Google Cloud" }
   ],
   achievements: [
     {
       title: "2nd Runner-Up at INNOVERSE'36",
-      description: "36Hrs National Level Hackathon held at SGT University"
+      description: "36Hrs National Level Hackathon held at SGT University",
+      caption: "Winning 2nd Runner-Up at the National Level Hackathon INNOVERSE'36"
     },
     {
-      title: "Top 5 at HACKMor",
-      description: "36Hrs National Level Hackathon held at Manav Rachna University"
+      title: "Listed in Top 5 among 45+ Teams at HACKMor",
+      description: "36Hrs National Level Hackathon held at Manav Rachna University",
+      caption: "Recognized as a Top 5 finalist at HACKMor hackathon"
+    },
+    {
+      title: "High Academic Performance",
+      description: "Maintained a CGPA of 9.32 in Integrated B.Tech + M.Tech (AI & ML)",
+      caption: "Consistent academic excellence in specialized AI/ML curriculum"
     }
   ],
   positions: [
@@ -124,18 +131,25 @@ export const portfolioData = {
     {
       role: "Hackathon Organizer",
       org: "INTELLIHACK (Intra-University Hackathon)",
-      period: "Mar 2025"
+      period: "Mar 2025",
+      description: "Led A 2-day intra-university hackathon at Amity with 100+ participants."
     }
   ],
   gallery: [
-    "/images/gallery/img1.jpg",
-    "/images/gallery/img2.jpg",
-    "/images/gallery/img3.jpg",
-    "/images/gallery/img4.jpg",
-    "/images/gallery/img5.jpg",
-    "/images/gallery/img6.jpg",
-    "/images/gallery/img7.jpg",
-    "/images/gallery/img8.jpg",
-    "/images/gallery/img9.jpg",
+    { src: "/images/gallery/img1.jpg", caption: "Presenting AI Workflows" },
+    { src: "/images/gallery/img2.jpg", caption: "Interactive Demo Session" },
+    { src: "/images/gallery/img3.jpg", caption: "Microsoft Event Collaboration" },
+    { src: "/images/gallery/img4.jpg", caption: "Keynote Presentation at GeeksforGeeks" },
+    { src: "/images/gallery/img5.jpg", caption: "Hackathon Mentorship" },
+    { src: "/images/gallery/img6.jpg", caption: "Google Campus Lead" },
+    { src: "/images/gallery/img7.jpg", caption: "Award Ceremony at Amity" },
+    { src: "/images/gallery/img8.jpg", caption: "AI India Conclave" },
+    { src: "/images/gallery/img9.jpg", caption: "INNOVERSE'36 Winners Circle" },
+    { src: "/images/gallery/img10.jpg", caption: "Hackathon Victory Moment" },
+    { src: "/images/gallery/img11.jpg", caption: "Industrial Visit to IIT Delhi" },
+    { src: "/images/gallery/img12.jpg", caption: "Public Speaking at GFG Event" },
+    { src: "/images/gallery/img13.jpg", caption: "DevFest 2025 Participation" },
+    { src: "/images/gallery/img14.jpg", caption: "Tech Community Meetup" },
+    { src: "/images/gallery/img15.jpg", caption: "Google Developer Groups Lead" },
   ]
 };
